@@ -1,0 +1,19 @@
+.env
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/
+*.log
+logs/
+*.db
+.DS_Store
+
+# Generated datasets, reports, and browser state
+*.csv
+*.xlsx
+analysis_results/
+downloads/
+browser-profile/
+chrome-profile/
